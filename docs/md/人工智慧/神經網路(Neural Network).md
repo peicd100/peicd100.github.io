@@ -101,6 +101,8 @@ $$
 
 ### 激活函數(Activation function)
 
+[參考影片](https://youtu.be/bHcJCp2Fyxs?list=PLJV_el3uVTsMhtt7_Y6sgTHGHp1Vb2P2J&t=831)
+
 我們要將線性函數轉換為非線性函數時，會使用到激活函數。
 以下介紹幾種常見激活函數：
 
